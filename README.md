@@ -94,6 +94,10 @@ plt.axis('off')
 
 # Closing is dilation followed by erosion
 closed_image = cv2.morphologyEx(image, cv2.MORPH_CLOSE, kernel)
+
+plt.imshow(cv2.cvtColor(closed_image, cv2.COLOR_BGR2RGB))  # Convert BGR to RGB
+plt.title("Closing Operation")
+plt.axis('off')
 ```
 ## Output
 
@@ -102,6 +106,8 @@ closed_image = cv2.morphologyEx(image, cv2.MORPH_CLOSE, kernel)
 <img width="342" height="337" alt="image" src="https://github.com/user-attachments/assets/8e691e72-43d3-4b45-a5c1-7f5379bc726d" />
 
 <img width="347" height="347" alt="image" src="https://github.com/user-attachments/assets/53a2090e-b56d-45dd-8209-502747697c53" />
+
+<img width="342" height="341" alt="image" src="https://github.com/user-attachments/assets/abf782a7-3f17-429c-93bc-9e221243f677" />
 
 ## Result
 Thus, the morphological operations Opening and Closing are successfully implemented using OpenCV.
